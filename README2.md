@@ -109,23 +109,6 @@ Contoh diagram ERD tersedia di `docs/erd_contoh.png`.
 - Pandas (pengolahan data), Parquet (penyimpanan kolumnar)
 - SQLite dan SQL
 - JSON dan XML (data semi-terstruktur)
-
-_Sesuaikan daftar library dengan `import` pada notebook._
-
-## Cara Menjalankan
-
-1. Clone repositori:
-   ```bash
-   git clone https://github.com/<username>/<nama-repo>.git
-   cd proyek_kunjungan_wisata_bali
-   ```
-2. Pasang dependensi (sesuaikan):
-   ```bash
-   pip install pandas pyarrow jupyter
-   ```
-3. Jalankan notebook secara berurutan dari folder `notebooks/`: `08_cleaning` → `09_transformasi` → `10_dataset_final` → `11_sqlite` → `12_nosql_json`.
-4. Hasil tiap tahap tersimpan di `data/interim/`, `data/processed/`, dan `data/final/`. Log eksekusi ada di `logs/`.
-
 > Folder `data/raw/` bersifat *read-only*: data mentah tidak boleh diubah.
 
 ## Catatan
