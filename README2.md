@@ -8,7 +8,7 @@ Pipeline data end-to-end untuk dataset kunjungan wisata Bali: mulai dari data me
 |---|---|
 | **Nama** | Kadek Satya Giri Sardhula |
 | **NIM** | 2501010088 |
-| **Mata Kuliah** | _[isi nama mata kuliah]_ |
+| **Mata Kuliah** | _[DATA ACQUISTION & MANEGEMENT]_ |
 
 ## Tujuan
 
